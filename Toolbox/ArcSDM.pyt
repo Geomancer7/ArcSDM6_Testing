@@ -1846,7 +1846,7 @@ class PCARaster(object):
         param_nodata_handling.value = "remove"
 
         param_transformed_data = arcpy.Parameter(
-            displayName="Transformed Data",
+            displayName="Transformed PCA Raster",
             name="transformed_data",
             datatype="DETable",
             parameterType="Required",
